@@ -56,9 +56,9 @@ class NextDeviceFamiliesFlag(StrEnum):
 class NextDeviceFamilies(StuderDeviceFamilies):
 
     # Static known families
-    TEST = NextDeviceFamily(            # Fake device to be able to test against Victron Cerbo GX
-        "tst",              # id
-        "Test",             # model (default) 
+    TEST1 = NextDeviceFamily(            # Fake device to be able to test against Victron Cerbo GX
+        "tst1",             # id
+        "Test 1",           # model (default) 
         100, 100,           # modbus device slaves,  start to end
         800,                # address for discovery
         None,               # Address for Model
@@ -66,12 +66,32 @@ class NextDeviceFamilies(StuderDeviceFamilies):
         834,                # address for Software version
         None,               # address for ObjectModel version
     )
+    TEST2 = NextDeviceFamily(            # Fake device to be able to test against Victron AC Loads
+        "tst2",             # id
+        "Test 2",           # model (default) 
+        31, 31,             # modbus device slaves,  start to end
+        3910,               # address for discovery
+        None,               # Address for Model
+        None,               # address for Serial number
+        None,               # address for Software version
+        None,               # address for ObjectModel version
+    )
+    TEST3 = NextDeviceFamily(            # Fake device to be able to test against Victron EV Charger
+        "tst3",             # id
+        "Test 3",           # model (default) 
+        40, 40,             # modbus device slaves,  start to end
+        3804,               # address for discovery
+        3810,               # Address for Model
+        3804,               # address for Serial number
+        3802,               # address for Software version
+        None,               # address for ObjectModel version
+    )
 
     SYSTEM = NextDeviceFamily(
         "sys",              # id
         "System",           # model (default) 
         1, 1,               # modbus device slaves,  start to end
-        1200,               # address for discovery
+        3908,               # address for discovery
         None,               # Address for Model
         None,               # address for Serial number
         None,               # address for Software version
@@ -81,7 +101,7 @@ class NextDeviceFamilies(StuderDeviceFamilies):
         "bat",              # id
         "Battery",          # model (default) 
         2, 6,               # modbus device slaves,  start to end
-        0,                  # address for discovery
+        318,                # address for discovery
         395,                # Address for Model
         None,               # address for Serial number
         None,               # address for Software version
@@ -91,7 +111,7 @@ class NextDeviceFamilies(StuderDeviceFamilies):
         "acs",              # id
         "AC Source",        # model (default) 
         7, 8,               # modbus device slaves,  start to end
-        0,                  # address for discovery
+        2,                  # address for discovery
         None,               # Address for Model
         None,               # address for Serial number
         None,               # address for Software version
