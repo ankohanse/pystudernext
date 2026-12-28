@@ -266,7 +266,7 @@ class NextDataset(StuderDataset):
 
         _LOGGER.info(f"Using {len(datapoints)} datapoints")
 
-        families = await NextDeviceFamilies.async_get_instance() # singleton instance
+        families = await NextDeviceFamilies.async_get_instance(flags=flags) # singleton instance
         super().__init__(datapoints, families)
 
 
@@ -298,7 +298,7 @@ class NextDataset(StuderDataset):
 
         _LOGGER.info(f"Using {len(datapoints)} datapoints")
 
-        families = NextDeviceFamilies.get_instance() # singleton instance
+        families = NextDeviceFamilies.get_instance(flags=flags) # singleton instance
         super().__init__(datapoints, families)
 
 

@@ -31,16 +31,17 @@ class AsyncNextApi(AsyncStuderApi):
     The actual Api for requesting and updating parameters via an async modbus tcp client.
     """
 
-    def __init__(self, host:str=DEFAULT_HOST, port:int=DEFAULT_PORT):
+    def __init__(self, host:str=DEFAULT_HOST, port:int=DEFAULT_PORT, flags:dict=None):
         """
         We connect to the MX Gateway.
         Once it is connected we can send Modbus requests.
         """
         self._host = host
         self._port = port
+        self._flags = flags
 
         self._client: AsyncModbusTcpClient = None
-        self._families = NextDeviceFamilies.get_instance()
+        self._families: NextDeviceFamilies = None
 
         # Diagnostics gathering
         self._diag_retries = {}
@@ -52,6 +53,8 @@ class AsyncNextApi(AsyncStuderApi):
         Connect to the remote gateway
         """
         try:
+            self._families = await NextDeviceFamilies.async_get_instance(flags=self._flags)
+
             await self._get_connected_client()
             return True
         

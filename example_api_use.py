@@ -41,15 +41,15 @@ def main():
     param_1815 = dataset.get_by_address(1815, NextDeviceFamilies.AC_SOURCE)
 
     # For testing
-    param_840 = dataset.get_by_address(840, NextDeviceFamilies.TEST)
-    param_841 = dataset.get_by_address(841, NextDeviceFamilies.TEST)
-    param_842 = dataset.get_by_address(842, NextDeviceFamilies.TEST)
-    param_843 = dataset.get_by_address(843, NextDeviceFamilies.TEST)
-    param_844 = dataset.get_by_address(844, NextDeviceFamilies.TEST)
-    param_868 = dataset.get_by_address(868, NextDeviceFamilies.TEST)
-    param_870 = dataset.get_by_address(870, NextDeviceFamilies.TEST)
+    param_840 = dataset.get_by_address(840, NextDeviceFamilies.TEST1)
+    param_841 = dataset.get_by_address(841, NextDeviceFamilies.TEST1)
+    param_842 = dataset.get_by_address(842, NextDeviceFamilies.TEST1)
+    param_843 = dataset.get_by_address(843, NextDeviceFamilies.TEST1)
+    param_844 = dataset.get_by_address(844, NextDeviceFamilies.TEST1)
+    param_868 = dataset.get_by_address(868, NextDeviceFamilies.TEST1)
+    param_870 = dataset.get_by_address(870, NextDeviceFamilies.TEST1)
 
-    api = NextApi(GATEWAY_HOST, GATEWAY_PORT)    
+    api = NextApi(GATEWAY_HOST, GATEWAY_PORT, flags={NextDeviceFamiliesFlag.ADD_TEST:True})    
     try:
         if not api.start():
             logger.info(f"Did not connect to Next Gateway")
