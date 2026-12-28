@@ -29,10 +29,10 @@ GATEWAY_HOST = "192.168.88.254"
 GATEWAY_PORT = 502
 
 async def main():
-    api = AsyncNextApi(GATEWAY_HOST, GATEWAY_PORT)
-
     families = await NextDeviceFamilies.async_get_instance(flags={NextDeviceFamiliesFlag.ADD_TEST:True})
     dataset = await NextDataset.async_get_instance(flags={NextDatasetFlag.ADD_TEST:True})
+
+    api = AsyncNextApi(GATEWAY_HOST, GATEWAY_PORT)
 
     try:
         if not await api.start():

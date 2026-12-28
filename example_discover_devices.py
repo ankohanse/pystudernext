@@ -31,10 +31,10 @@ GATEWAY_HOST = "192.168.88.254"
 GATEWAY_PORT = 502
 
 def main():
-    api = NextApi(GATEWAY_HOST, GATEWAY_PORT)
-
     families = NextDeviceFamilies.get_instance(flags={NextDeviceFamiliesFlag.ADD_TEST:True})
     dataset = NextDataset.get_instance(flags={NextDatasetFlag.ADD_TEST:True})
+
+    api = NextApi(GATEWAY_HOST, GATEWAY_PORT)
 
     try:
         if not api.start():

@@ -209,7 +209,7 @@ class NextDeviceFamilies(StuderDeviceFamilies):
         Initialize the NextDeviceFamilies instance
         """
         flags = flags or {}
-        filter = ['tst'] if flags.get(NextDeviceFamiliesFlag.ADD_TEST, False) else []
+        filter = ['tst1','tst2','tst3'] if not flags.get(NextDeviceFamiliesFlag.ADD_TEST, False) else []
 
         # Gather the list of defined Device Families
         list = [val for val in NextDeviceFamilies.__dict__.values() if isinstance(val, NextDeviceFamily) and val.id not in filter]
