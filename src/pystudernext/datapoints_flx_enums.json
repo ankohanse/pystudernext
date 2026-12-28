@@ -102,10 +102,10 @@
         "options": {
             "0": "Safe state opened",
             "1": "Safe state closed",
-            "2": "Rel. man. opened",
-            "3": "Rel. man. closed",
-            "4": "Rel. auto. opened",
-            "5": "Rel. auto. closed"
+            "2": "Manually opened",
+            "3": "Manually closed",
+            "4": "Automatically opened",
+            "5": "Automatically closed"
         }
     },
     {
@@ -226,10 +226,10 @@
         "options": {
             "0": "Safe state opened",
             "1": "Safe state closed",
-            "2": "Rel. man. opened",
-            "3": "Rel. man. closed",
-            "4": "Rel. auto. opened",
-            "5": "Rel. auto. closed"
+            "2": "Manually opened",
+            "3": "Manually closed",
+            "4": "Automatically opened",
+            "5": "Automatically closed"
         }
     },
     {
@@ -350,10 +350,10 @@
         "options": {
             "0": "Safe state opened",
             "1": "Safe state closed",
-            "2": "Rel. man. opened",
-            "3": "Rel. man. closed",
-            "4": "Rel. auto. opened",
-            "5": "Rel. auto. closed"
+            "2": "Manually opened",
+            "3": "Manually closed",
+            "4": "Automatically opened",
+            "5": "Automatically closed"
         }
     },
     {
